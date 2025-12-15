@@ -1,4 +1,4 @@
-“# Els meus apunts de Sistemes Operatius - AristeoSolana”
+# Els meus apunts de Sistemes Operatius - AristeoSolana
 ## Descripció 
 Aquest repositori conté l’essència dels sistemes Operatius de 1r ASIX
 
